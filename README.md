@@ -51,7 +51,7 @@ This repository is a work in progress. New solutions, programming languages, and
 
 ---
 
-**Profile:** [Codeforces](https://codeforces.com/sumancodex)  
+**Profile:** [Codeforces](https://codeforces.com/profile/sumancodex)  
 **Author:** [SumanCodex](https://github.com/SumanCodex)
 
 *One problem at a time. One step closer to better problem-solving.*

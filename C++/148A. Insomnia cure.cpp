@@ -5,40 +5,14 @@ int main() {
     int k, l, m, n, d;
     cin >> k >> l >> m >> n >> d;
 
-    int count = d;
-    vector<int> v;
-    for (int i = 0; i < d; i++) {
-        v.push_back(i + 1);
-    }
+    int count = 0;
 
-    for (int i = k; i <= d; i += k) {
-        auto it = find(v.begin(), v.end(), i);
-        if (it != v.end()) {
-            v.erase(it);
+    for (int i = 1; i <= d; i++) {
+        if (i % k == 0 || i % l == 0 || i % m == 0 || i % n == 0) {
+            count++;
         }
     }
 
-    for (int i = l; i <= d; i += l) {
-        auto it = find(v.begin(), v.end(), i);
-        if (it != v.end()) {
-            v.erase(it);
-        }
-    }
-
-    for (int i = m; i <= d; i += m) {
-        auto it = find(v.begin(), v.end(), i);
-        if (it != v.end()) {
-            v.erase(it);
-        }
-    }
-
-    for (int i = n; i <= d; i += n) {
-        auto it = find(v.begin(), v.end(), i);
-        if (it != v.end()) {
-            v.erase(it);
-        }
-    }
-    
-    cout << d - v.size();
+    cout << count << endl;
     return 0;
 }

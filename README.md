@@ -1,6 +1,6 @@
 # Codeforces Solutions
 
-A curated collection of my solutions to **[Codeforces]([@sumancodex](https://codeforces.com/profile/sumancodex))** problems, written in C++.
+A curated collection of my solutions to **[Codeforces](https://codeforces.com/profile/sumancodex)** problems, written in C++.
 
 This repository serves as my personal archive and accountability tracker for Competitive Programming. It exists to document my consistent practice, track my growth in algorithmic thinking, and serve as a quick reference for standard problem-solving patterns.
 
@@ -13,9 +13,9 @@ Codeforces-Solutions/
 │
 ├── Contests/
 │   ├── Codeforces Round 1140 (Div. 3)/
-    │    ├── A. Keys and Lockers.cpp
-    │    ├── B. Banana Boxes.cpp
-    │    └── C. Tedious Problem.cpp
+│   │    ├── A. Keys and Lockers.cpp
+│   │    ├── B. Banana Boxes.cpp
+│   │    └── C. Tedious Problem.cpp
 │   ├── Codeforces Round 1141 (Div. 2)/
 │   ├── Codeforces Round 1143 (Div. 3)/
 │   └── ...

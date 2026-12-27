@@ -1,57 +1,30 @@
 # Codeforces Solutions
 
-A growing collection of my solutions to **[Codeforces](https://codeforces.com/)** problems, implemented in multiple programming languages.
+A curated collection of my solutions to **[Codeforces]([@sumancodex](https://codeforces.com/profile/sumancodex))** problems, written in C++.
 
-This repository documents my journey in Competitive Programming, problem-solving, and improving algorithmic thinking, one problem at a time.
+This repository serves as my personal archive and accountability tracker for Competitive Programming. It exists to document my consistent practice, track my growth in algorithmic thinking, and serve as a quick reference for standard problem-solving patterns.
 
 ## 📂 Repository Structure
 
-Solutions are organised by programming language, with each file named after its corresponding Codeforces problem.
+Solutions are split by practice style: standalone problemset questions and full contest submissions. Each file is named after the problem title/number.
 
 ```text
 Codeforces-Solutions/
 │
-├── Problems/
-│   └── 4A. Watermelon.cpp
-│
 ├── Contests/
-│   └── 4A. Watermelon.py
+│   ├── Codeforces Round 1140 (Div. 3)/
+    │    ├── A. Keys and Lockers.cpp
+    │    ├── B. Banana Boxes.cpp
+    │    └── C. Tedious Problem.cpp
+│   ├── Codeforces Round 1141 (Div. 2)/
+│   ├── Codeforces Round 1143 (Div. 3)/
+│   └── ...
+│
+├── Problems/
+│   ├── 4A. Watermelon.cpp
+│   ├── 71A. Way Too Long Words.cpp
+│   ├── 231A. Team.cpp
+│   ├── 282A. Bit++.cpp
+│   └── ... 
 │
 └── README.md
-```
-
-More languages and solutions will be added as the repository grows.
-
-## 💻 Languages
-
-| Language | Directory | Status |
-|:---|:---|:---|
-| C++ | `C++/` | Active |
-| Python | `Python/` | Active |
-
-## 🧩 Problems
-
-Solutions are based on problems from the Codeforces problemset, covering different difficulty levels, topics, and algorithmic concepts.
-
-Each solution is maintained as a separate source file for easy navigation and reference.
-
-*More problems will be added regularly.*
-
-## 🎯 Goals
-
-- Build strong problem-solving fundamentals.
-- Improve algorithmic thinking and coding efficiency.
-- Practise across multiple programming languages.
-- Explore different algorithms and data structures.
-- Maintain a consistent competitive programming journey.
-
-## 📈 Progress
-
-This repository is a work in progress. New solutions, programming languages, and problem-solving approaches will be added over time.
-
----
-
-**Profile:** [Codeforces](https://codeforces.com/profile/sumancodex)  
-**Author:** [SumanCodex](https://github.com/SumanCodex)
-
-*One problem at a time. One step closer to better problem-solving.*

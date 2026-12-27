@@ -11,10 +11,10 @@ Solutions are organised by programming language, with each file named after its 
 ```text
 Codeforces-Solutions/
 │
-├── C++/
+├── Problems/
 │   └── 4A. Watermelon.cpp
 │
-├── Python/
+├── Contests/
 │   └── 4A. Watermelon.py
 │
 └── README.md
